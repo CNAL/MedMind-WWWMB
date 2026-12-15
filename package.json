@@ -1,0 +1,10 @@
+{
+  "name": "medmind",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-viewer.mjs"
+  },
+  "dependencies": {
+    "@google/model-viewer": "4.4.0"
+  }
+}
